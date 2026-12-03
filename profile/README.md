@@ -1,4 +1,4 @@
-![Cravo. Agentes em sintonia.](https://raw.githubusercontent.com/cravodev/.github/main/profile/assets/cravo-banner.png)
+![Cravo. Agentes em sintonia.](https://raw.githubusercontent.com/cravodev/.github/main/profile/assets/cravo-banner-v2.png)
 
 O Cravo é um aplicativo desktop que reúne seus repositórios, o contexto dos projetos e agentes de IA em um só lugar.
 
